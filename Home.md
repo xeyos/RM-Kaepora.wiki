@@ -1,4 +1,8 @@
 # Versions
+**v0.04 (6ª It 14/05/14)**
+* A rm client (such as navi) can now register users.
+* Network module refactored to use a state machine pattern.
+
 **v0.03 (5ª It 5/05/14)**
 * Handshake against a rm-navi client developed and tested.
 * Cypher system using RSA+blowfish
