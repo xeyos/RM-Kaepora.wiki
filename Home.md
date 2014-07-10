@@ -1,4 +1,7 @@
 # Versions
+**v0.05 (7ª It 10/07/14)**
+* A rm client (such as navi) can now log-in an existing user.
+
 **v0.04 (6ª It 14/05/14)**
 * A rm client (such as navi) can now register users.
 * Network module refactored to use a state machine pattern.
