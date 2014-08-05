@@ -1,4 +1,9 @@
 # Versions
+**v0.07 (8ª & 9ª It 05/08/14)**
+* A rm client can now send/recive friend invites.
+* Refactorized send/receive system.
+* Refactorized options saving system.
+
 **v0.05 (7ª It 10/07/14)**
 * A rm client (such as navi) can now log-in an existing user.
 
