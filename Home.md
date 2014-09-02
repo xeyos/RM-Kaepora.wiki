@@ -1,4 +1,7 @@
 # Versions
+**v0.08 (10ª & 11ª It 02/09/14)**
+* Kaepora can now manage chatRooms
+
 **v0.07 (8ª & 9ª It 05/08/14)**
 * A rm client can now send/recive friend invites.
 * Refactorized send/receive system.
