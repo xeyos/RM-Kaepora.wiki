@@ -1,4 +1,7 @@
 # Versions
+**v0.1 (18ª It 06/02/15)**
+* Solved major bug where if someone was invited while disconnected and accepts that invitation, fields of the friendship were switched and communication between friends was imposible. 
+
 **v0.08 (10ª & 11ª It 02/09/14)**
 * Kaepora can now manage chatRooms
 
